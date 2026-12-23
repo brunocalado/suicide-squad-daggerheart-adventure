@@ -75,7 +75,7 @@ https://github.com/brunocalado/suicide-squad-daggerheart-adventure/releases/late
 ```
 
 # How To
-Import the compendiums inside the module into the world.
+In the Compendium tab, open the **Suicide Squad (Adventure)** folder. Right-click each compendium (Actors, Scenes, Journals and Playlist) and click **Import All Content** to bring it into the world.
 
 # Changelog
 You can read changes at [CHANGELOG](CHANGELOG.md)
