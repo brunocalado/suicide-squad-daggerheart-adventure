@@ -1,3 +1,6 @@
+# Unreleased
+- [Changed] The module is now installed and updated from its GitHub releases.
+
 # 1.0.3
 - new song
 - compendiums are hide from players now 

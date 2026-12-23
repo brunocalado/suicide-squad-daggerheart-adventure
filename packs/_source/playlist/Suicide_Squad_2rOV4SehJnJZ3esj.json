@@ -1,0 +1,71 @@
+{
+  "name": "Suicide Squad",
+  "sounds": [
+    {
+      "name": "Shadows In The Chains",
+      "path": "modules/suicide-squad-daggerheart-adventure/music/Shadows%20in%20the%20Chains.mp3",
+      "channel": "",
+      "volume": 0.5,
+      "repeat": false,
+      "fade": null,
+      "description": "<p>[Verse]</p><p>Under the whip of a ghost unseen</p><p>We march like shadows</p><p>Silent</p><p>Mean</p><p>Steel on our wrists</p><p>Fire in our veins</p><p>Bound by the leash</p><p>Bound by the chains</p><p>[Chorus]</p><p>Run or stay</p><p>It’s all the same</p><p>This deadly leash don’t play no games</p><p>We’re the broken</p><p>The bruised</p><p>The damned</p><p>What’s left of us slips through our hands</p><p>[Verse 2]</p><p>Trust is a knife that cuts too deep</p><p>In a den of wolves</p><p>No one can sleep</p><p>We’re a deck of cards</p><p>Shuffled lies</p><p>Every breath</p><p>A roll of dice</p><p>[Prechorus]</p><p>They own the leash</p><p>We own the scars</p><p>We light our way with stolen stars</p><p>[Chorus]</p><p>Run or stay</p><p>It’s all the same</p><p>This deadly leash don’t play no games</p><p>We’re the broken</p><p>The bruised</p><p>The damned</p><p>What’s left of us slips through our hands</p><p>[Bridge]</p><p>Kingdoms crumble</p><p>But we’re still chained</p><p>No thrones to steal</p><p>No glory gained</p><p>What’s a soul worth</p><p>In shadows cast</p><p>When all you have is the next breath’s grasp</p>",
+      "_id": "xSi7sFBnR0YNJ6h4",
+      "playing": false,
+      "sort": 0,
+      "flags": {},
+      "_key": "!playlists.sounds!2rOV4SehJnJZ3esj.xSi7sFBnR0YNJ6h4"
+    },
+    {
+      "name": "Valley Of Ashes",
+      "path": "modules/suicide-squad-daggerheart-adventure/music/Valley%20of%20Ashes.mp3",
+      "channel": "",
+      "volume": 0.5,
+      "repeat": false,
+      "fade": null,
+      "description": "<p>[Verse]</p><p>Iron in the hills it bled like veins</p><p>Two crowns fought for the marrow’s claim</p><p>Steel sang loud the years were slain</p><p>The soil drank tears and blood the same</p><p>[Prechorus]</p><p>Ashes don’t forget they don’t forgive</p><p>The ghosts of war still howl to live</p><p>[Chorus]</p><p>In the valley of ashes where no flags wave</p><p>Where the roots are twisted in a soldier’s grave</p><p>The war isn’t over it just sleeps in the dust</p><p>One spark and it rises to devour us</p><p>[Verse 2]</p><p>Truce is a thread frayed by whispers and lies</p><p>The hawks scream louder than the widows’ cries</p><p>Fingers twitch on swords not yet laid to rest</p><p>The peace is a blade dull but pressed</p><p>[Prechorus]</p><p>Cinders in the wind they circle the sky</p><p>Smoke remembers where the embers lie</p><p>[Chorus]</p><p>In the valley of ashes where no flags wave</p><p>Where the roots are twisted in a soldier’s grave</p><p>The war isn’t over it just sleeps in the dust</p><p>One spark and it rises to devour us</p>",
+      "_id": "J78iBJg9i91RPXhu",
+      "playing": false,
+      "sort": 0,
+      "flags": {},
+      "_key": "!playlists.sounds!2rOV4SehJnJZ3esj.J78iBJg9i91RPXhu"
+    },
+    {
+      "name": "Two Roads To The Grave",
+      "path": "modules/suicide-squad-daggerheart-adventure/music/Two%20Roads%20to%20the%20Grave.mp3",
+      "channel": "",
+      "volume": 0.5,
+      "repeat": false,
+      "fade": null,
+      "description": "",
+      "_id": "znGmCdNGppffTFDE",
+      "playing": false,
+      "sort": 0,
+      "flags": {},
+      "_key": "!playlists.sounds!2rOV4SehJnJZ3esj.znGmCdNGppffTFDE"
+    }
+  ],
+  "channel": "music",
+  "mode": 0,
+  "playing": false,
+  "folder": null,
+  "sorting": "a",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "createdTime": 1759963725591,
+    "modifiedTime": 1759963725591,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "2rOV4SehJnJZ3esj",
+  "sort": 0,
+  "_key": "!playlists!2rOV4SehJnJZ3esj"
+}

@@ -1,0 +1,398 @@
+{
+  "name": "Suicide Squad",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Player Information",
+      "type": "text",
+      "_id": "fj4qTWAN9JZG8y0t",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Adventure Summary</h1><p>For you, freedom is over. The past, with all its crimes and dark glories, has finally caught up to you.</p><p>You will awaken at rock bottom, chained in darkness, not as prisoners awaiting judgment, but as tools to be used. A ruthless master, a figure of power and cruelty, has torn you from your lives to form a task force of outcasts, a squad of the condemned for a mission that no one in their right mind would accept.</p><p>An invisible and deadly leash has been tied to each of you. Obedience means a chance to see the sun rise the next day. Defiance means a swift and violent death. There is no negotiation. There is no escape. You are disposable pawns in a game whose rules you do not know.</p><p>The imposed task is impossible, shrouded in secrets and intrigues that could shake the foundations of kingdoms. You will be forced to operate in the shadows, hunting a target of unimaginable importance, where every step is watched and betrayal lurks around every corner.</p><p>The question is not whether you are good or evil. The only question that matters is: will you survive? Who can you trust when everyone on the team is a criminal like you? And, when the dust settles, what will be left of your souls?</p><p>Prepare yourselves. The fate of nations rests on the shoulders of the most unlikely and disposable squad ever assembled. Your squad.</p><p></p><h1>History of the Kingdoms</h1><p>Here is a brief history of the conflict, designed to give depth and motivation to the events of your adventure.</p><p></p><p>The War of the Iron Wound: The Conflict between Kareth and Valdor</p><p>The peace that hangs over Kareth and Valdor today is young and fragile, a thin layer of ice over a river of resentment that flowed for fifteen long years. Known in the annals of history as the \"War of the Iron Wound,\" the conflict did not begin with armies, but with the discovery of iron ore veins of unparalleled purity in the Green Valley, a strip of fertile land that marked the unofficial border between the two kingdoms.</p><p></p><p>The Cause (17 years ago)</p><p>For generations, the Green Valley was a land of shepherds and farmers. However, when the blacksmiths of Kareth, a militaristic and industrial kingdom, discovered the wealth beneath the soil, they claimed the entire valley, citing the need for resources for the \"protection and prosperity of the kingdom.\" Valdor, an older, more traditional kingdom, responded with centuries-old treaties that proved their sovereignty over at least half of those lands. Diplomacy failed, rhetoric flared, and Kareth's first pickaxe into the valley's soil was seen as the first strike of a war axe.</p><p></p><p>The Years of Bleeding (15 years of war)</p><p>The war was brutal and divided into three distinct phases:</p><ul><li><p>The Blade's Offensive (Years 1-4): Kareth, with its better-equipped army and aggressive doctrine, invaded the Green Valley with overwhelming force. They gained ground quickly, expecting a swift capitulation from Valdor. However, they underestimated the resilience of the people of Valdor, who, fighting on their own territory, turned every hill and forest into a deadly trap.</p></li><li><p>The Meat Grinder (Years 5-12): Kareth's offensive stagnated, and the war turned into a conflict of attrition. Colossal battles for mere meters of muddy land became commonplace. Fortresses were besieged for years, villages were taken and retaken dozens of times, and the fertile fields of the valley were sown with blood and steel. It was in this phase that an entire generation of youth from both kingdoms was lost. General Malrik Draavos rose through the ranks of Kareth during this period, becoming known for his cruelty and tactical efficiency.</p></li><li><p>The Silent Collapse (Years 13-15): After more than a decade of total war, both kingdoms were on the brink of collapse. The coffers were empty, abandoned farms led to famine, and the population, exhausted from mourning, no longer supported the conflict. The war did not end with a decisive battle, but rather with a collective groan of exhaustion.</p></li></ul><p></p><p>The Fragile Truce (2 years ago to the present)</p><p>Two years ago, under pressure from exhausted nobles and a starving populace, the monarchs of Kareth and Valdor agreed to the \"Armistice of the Burned Fields.\" It was not a peace treaty, but a simple truce. The weapons fell silent, but the central issue—the ownership of the Green Valley—was never resolved. The valley became a no-man's-land, a demilitarized scar between the kingdoms.</p><p>Today, the truce is defended by those who remember the cost of the war, like the idealistic Prince Aelric. However, on both sides, there are \"war hawks,\" men like General Draavos, who see the truce not as peace, but as a humiliating pause. For them, the fifteen years of sacrifice will only have been worthwhile with total victory, and the Iron Wound must be reopened so that it can, once and for all, be \"healed\" in favor of their kingdom.</p><p></p><h1>Character Creation: The Condemned</h1><p>In this adventure, you are not heroes. Each of you has a past stained by deeds that have marked you as an enemy of the kingdom. You are outcasts, pariahs in the eyes of the law and society.</p><p>During character creation, you must decide on the significant crime (or crimes) that led to your capture. You can create your own or choose from the suggestions below:</p><ul><li><p>Theft of a priceless noble heirloom</p></li><li><p>Assassination for hire</p></li><li><p>Treason against the Crown</p></li><li><p>Espionage for the rival kingdom of Valdor</p></li><li><p>Desertion during the War of the Iron Wound</p></li><li><p>Smuggling of forbidden artifacts or substances</p></li><li><p>The practice of forbidden sorcery</p></li></ul><p>All characters for this adventure begin at Level 4. This reflects your experience and the notoriety that ultimately led to your capture.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.fj4qTWAN9JZG8y0t"
+    },
+    {
+      "sort": 200000,
+      "name": "GM Information",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Adventure Summary</h1><p>A group of notorious criminals, each with a past stained by crimes, is captured by General Malrik Draavos, an ambitious and ruthless commander of the Kingdom of Kareth. Instead of a public execution, Draavos offers them a single, dangerous chance at survival. To ensure total obedience, he inscribes a cursed rune on the characters' bodies that will kill them within a limited time or at the slightest sign of betrayal.</p><p>Malrik's goal is purely political: to provoke an incident to break the fragile two-year truce between Kareth and the neighboring kingdom of Valdor. His weapon to reignite the conflict is the assassination of Prince Aelric of Valdor, who is traveling to Kareth on a diplomatic mission.</p><p></p><p>The General's plan is simple and cruel:</p><p>The group, composed of known criminals, must execute the prince while dressed in Kareth's uniforms, making the act look like an official order from the kingdom.</p><p>After the assassination, Malrik intends to declare that the crime was the work of \"infiltrated terrorists and bandits\" (the characters themselves), washing his hands before the crown but ensuring the war he so desires. The group's criminal history is the perfect excuse.</p><p>Even if the mission is completed, Malrik does not intend to leave survivors. He wears a command medallion around his neck that can instantly activate the deadly rune, eliminating the witnesses whenever he pleases.</p><p>The players, now pawns in a deadly game, must decide: obey a tyrant, resist and face certain death, or find a way to rid themselves of the curse and disarm the conspiracy before a new war devastates two kingdoms.</p><p></p><h1>GM Notes</h1><p>This adventure features an instant-death mechanic. It is crucial to clearly communicate this to your players. Ensure they understand that the cursed rune is not a simple threat; direct defiance of General Draavos or failure to complete the mission within the time limit will result in immediate character death.</p><p>The characters are known criminals. If identified, their reputation will likely cause problems: city guards may attempt to arrest them on sight, and NPCs might treat them with hostility or refuse to help. However, this same reputation can also provide an unexpected advantage.</p><ol><li><p>Example 1 (Intimidation): When dealing with shady individuals in a place like the Silvercross black market, a character's fearsome reputation might make an informant too scared to lie or withhold information.</p></li><li><p>Example 2 (Access): Their notoriety could be the very key to gaining an audience with a powerful criminal figure, like an assassin or a spymaster, who would refuse to meet with law-abiding citizens.</p></li></ol><p>The characters are under immense pressure: they have a tight deadline before being executed, they are under constant surveillance by the General's spies, and they are fugitives who risk being recognized. Furthermore, simply approaching the prince's heavily guarded convoy is a formidable challenge in itself. Emphasize the tense and dangerous nature of their situation with descriptions that highlight these pressures.</p><p>Examples of Narrative Descriptions to Read to Your Players:</p><ol><li><p>(To emphasize the spies): \"As you scan the trees on the ridge overlooking the road, you catch a brief, unnatural glint—like sunlight hitting a piece of polished glass or metal. It vanishes as quickly as it appeared. A moment later, you notice a lone traveler on the road ahead, supposedly a simple merchant, but their gaze lingers on your group a second too long. The feeling is unmistakable: you are being watched.\"</p></li><li><p>(To emphasize the time limit and the rune): \"As the sun sets, casting long shadows across the camp, you all feel a simultaneous, cold throb from the back of your necks. It’s not painful, but it's a chilling, physical reminder from General Draavos. The rune seems to leech the warmth from the air, a silent promise of the fate that awaits you if you fail.\"</p></li><li><p>(To emphasize their criminal reputation): \"While moving through the crowded streets of Silvercross, you see a city guard's eyes snap towards your rogue's face. The guard’s hand instinctively goes to the hilt of his sword as a flicker of recognition—and contempt—crosses his features. He mutters something to his partner, and now two pairs of eyes are fixed on you. You haven't been caught, but the net feels like it's tightening with every step you take in public.\"</p></li></ol>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_id": "ATms6RVagVgo6kWG",
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.ATms6RVagVgo6kWG"
+    },
+    {
+      "sort": 300000,
+      "name": "Act 1: The Ultimatum in the Dungeon",
+      "type": "text",
+      "_id": "6vRZuMr9Z0tE2wGv",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Setting: The characters awaken suddenly, their heads throbbing and their wrists bound by cold iron shackles to a damp stone wall. The air is heavy and smells of mold and despair. They are in the dungeon of a military fort in Kareth.</p><p>The Confrontation: The cell door creaks open, revealing the imposing figure of General Malrik Draavos, flanked by two heavily armored soldiers. He regards them with a cold gaze and a contemptuous smile.</p><p>General Malrik: \"Good morning. I imagine you have questions. Let me simplify.\" He makes a subtle gesture, and the characters feel a sudden, painful burning somewhere on their bodies. \"A rune of arcane power has been inscribed into the flesh of each of you. A leash. It grants me the power to end your lives with a mere thought. Therefore, you will do exactly as I command.\"</p><p>At this moment, an NPC prisoner in the same cell (a captured rebel or another criminal) reacts with fury:</p><p>Prisoner: \"I recognize you... General Draavos! You war dog! I don't know what your dirty game is, but I will never obey you! I will never serve a tyrant like you!\"</p><p>Then, the prisoner spits on the ground at the General's feet. Malrik's expression does not change. He simply touches the medallion on his neck. The rune on the prisoner's body glows intensely for a second, and then his head explodes in a shower of blood and violence, silencing the defiance. The General slowly scans each of the characters.</p><p>General Malrik: \"Would anyone else like to express their discontent?\"</p><blockquote><p>Note for the Master: Make it clear to the players that the threat is real and immediate. Any act of direct rebellion here will result in death. The intention is to force them to accept the mission to buy time and find an opportunity to turn the tables. If they hesitate, you can describe Malrik's medallion glowing softly as a reminder.</p></blockquote><p>The Mission: Once the group accepts (even if reluctantly), the General details the plan:</p><p>General Malrik: \"Excellent. I see you understand the situation. Your... talents and reputations make you perfect for my service. The task is simple. Prince Aelric of Valdor is traveling to our kingdom. You will intercept and kill him. You will do this wearing the uniforms of my army, so there is no doubt as to who ordered the attack.\"</p><p>He holds out a rolled-up map. \"This is the route of the diplomatic convoy. How, when, and where you carry out the attack... is not my problem. Just do it. Fulfill the mission, and I will remove your leashes. Fail, flee, or betray me, and death will be the only freedom you will know.\"</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.6vRZuMr9Z0tE2wGv"
+    },
+    {
+      "sort": 300000,
+      "name": "Act 2: Shadows on the Frontier",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Setting: After being transported under guard, the party is released in the wilderness at a strategic point between the Kareth-Valdor border and the town of Brackengate.</p><p>They are outfitted with the uniforms and symbols of the Kareth army to maintain their cover. They are also given a cache of supplies to aid their mission. The GM should have each player roll for one Rare item and one Rare consumable from the loot tables. Each PC also receives a horse.</p><p>The Starting Point: The act begins as the party takes stock of their new equipment, alone on the frontier. They must confer and decide on their first move: Will they enter Brackengate for information, scout the convoy's route, or attempt a direct approach?</p><p>The Challenge: Prince Aelric's convoy is not an easy target. It is a well-defended caravan, with elite knights from Valdor and a guard of honor from Kareth (who are unaware of the General's plan). The players need to use strategy and cunning to get close. The caravan will make stops in villages and inns along its journey, creating opportunities for infiltration, sabotage, or information gathering.</p><p>The Complication (The General's Eyes): The group is not alone. General Draavos has scattered his secret agents along the entire route, disguised as merchants, hunters, or simple travelers. They watch the group's progress from a distance, reporting any suspicious activity. Any significant deviation from the plan to attack the Prince will be seen and reported, activating the death sentence from the medallion.</p><blockquote><p>GM Note: Before the party finalizes their plan, find an opportunity to give them a hint about the General's spies. This could be a glint of sunlight off a spyglass in the distant hills, an unsettling feeling of being watched, or an overly curious traveler on the road to Brackengate who asks too many questions.</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_id": "a3VezAMkj8PKxM6c",
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.a3VezAMkj8PKxM6c"
+    },
+    {
+      "sort": 300000,
+      "name": "Act 3: The Path of Betrayal",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Prince Aelric's Convoy Itinerary</h1><p>Total Journey: Approximately 7 days.</p><p>Rune Time Limit: If the prince reaches his final destination, the general will trigger the runes and kill the entire party at a moment of his choosing.</p><p></p><h2>Brackengate's Crossroads</h2><p>A small, rustic village with an inn, \"The Thirsty Boar.\" It is the first stop in Kareth, where security is more relaxed.</p><p>Opportunities: Observe the convoy, set an ambush in the nearby forest, sabotage supplies, or identify the General's spies.</p><p></p><h2>Silvercross</h2><p>Silvercross: A bustling trade hub built at the crossroads of major continental routes. Caravans from all corners of the kingdoms converge here, making the city a vibrant melting pot of cultures and commerce. Its prosperity has funded a well-trained and vigilant city guard.</p><p>Opportunities: Use the crowd to infiltrate, find resources on the black market (poisons, equipment), contact potential allies (a mage who understands runes, a spy from Valdor, a local noble who hates the General), or carry out a chaotic urban attack.</p><p></p><h2>Vanguard City</h2><p>Aegisgard Castle: The last stop on the prince's diplomatic journey, this imposing fortress serves as the heart of Kareth's capital city, Vanguard. The city itself is heavily patrolled, but security within the castle walls is at its maximum level and almost impenetrable.</p><p>Opportunities: A critical countdown begins the moment the convoy arrives. If Prince Aelric is alive and well, the squad will have only a few hours to act before General Draavos triggers the deadly runes to eliminate them. This tight deadline can only be extended if the prince is delivered dead or dying, buying the squad precious time to enact a plan against the General.</p><p>With the clock ticking, a direct attack is suicidal. The squad must use the surrounding city of Vanguard to their advantage: create a diversion amidst the urban chaos, find last-minute allies among officers loyal to the King, or use secret passages to infiltrate the fortress. The castle is the only place to confront Draavos, but every second counts.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_id": "7ESZiMvFN77Xzp4Y",
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.7ESZiMvFN77Xzp4Y"
+    },
+    {
+      "sort": 300000,
+      "name": "Crucial Information",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Crucial Information</h1><h2>About the Convoy</h2><p>Prince Aelric: Young and idealistic, but not naive. He is a skilled swordsman who firmly believes in peace.</p><p>Lady Elara: The prince's advisor, intelligent and perceptive. She already suspects something is wrong and is the ideal person to contact if the group wants to ally with the prince. She is a powerful mage.</p><p>Commander Thorne: Head of the Valdor guard. A pragmatic and loyal veteran who trusts no one from Kareth, making him the main obstacle to an attack.</p><p>There is also a total of 2 Elite Soldier (Kareth) + 2 Elite Soldier (Valdor) times the number of players. Additionally, the caravan has some servants.</p><p></p><h2>About the General's Spies</h2><p>Spies are a potential threat along the entire route, hiding in plain sight as common travelers, merchants, or hunters. They possess a magical means of communication with the General, allowing them to report any suspicious activity. However, to avoid magical detection, they are under orders to only make contact at the end of each day, or in the event of a significant occurrence. This operational security creates small windows of opportunity for the party to act without immediate reprisal.</p><p></p><h2>About General Draavos's Location</h2><p>General Draavos himself will be at Prince Aelric's final destination: Aegisgard Castle. He expects the assassination to occur long before the convoy reaches the castle, preferably in the wilderness. This makes it easier to sell the official story: that the attack was the work of \"infiltrated terrorists and bandits\".</p><p>This presents a dangerous opportunity for the squad. If they wish to confront the General, expose his plan, or attempt to disable the command medallion, the castle is the only place they are guaranteed to find him. However, they must be exceptionally cunning. A direct assault would be suicide, and Draavos can execute them all with a single thought if he suspects betrayal.</p><p></p><h2>About the Cursed Rune</h2><p>A cursed rune has been magically inscribed on the back of each character's neck. It is small and resembles an intricate, dark tattoo.</p><p>Resilience: The curse is immensely powerful and bound to the character's life force, not just their flesh. Physical attempts to remove it—such as scratching, cutting, or even flaying the skin—are useless and will not deactivate it.</p><p>The Solution: The only known way to permanently disable the runes and free the squad is to destroy the command medallion worn by General Draavos. The medallion must be completely melted down to break the curse.</p><p>A Possible Lifeline: A powerful enough mage, such as Lady Elara, might not be able to remove the curse, but they could interfere with its magic. With her help, it may be possible to create a delay in the rune's activation. If the General were to trigger the curse, this interference would grant the characters a few precious moments before death, instead of the instantaneous end he promised.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_id": "mujbN4ZHIn4inf9R",
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.mujbN4ZHIn4inf9R"
+    },
+    {
+      "sort": 300000,
+      "name": "Possible Adventure Outcomes",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Possible Adventure Outcomes</h1><p>1. The Spark of War: The characters follow the plan and kill Aelric. The war begins. Malrik achieves his goal and, no longer needing the group, he executes them via the rune.</p><p>2. The Forged Death: The group fakes the prince's death, deceiving Malrik's spies. The prince survives and becomes a powerful secret ally. The group can try to get Malrik exposed.</p><p>3. Unmasking the General: The characters gather evidence and allies, exposing Malrik's conspiracy directly to the King of Kareth. Malrik is tried as a traitor, and peace is saved. The PCs may be pardoned or become unlikely heroes of the realm.</p><p>4. The Assassination with Consequences: The group kills Aelric but leaves behind irrefutable proof of Malrik's conspiracy. The truth comes to light, demoralizing the General and turning the people against him. The characters bear the guilt of the prince's death but are the catalysts for a tyrant's downfall.</p><p>5. The Final Gesture — Sacrifice and Redemption: The group finds a way to prevent the war, either by saving the prince publicly or by destroying Malrik's medallion in a direct confrontation. However, the cost is high, requiring the sacrifice of one or more group members to disable the runes or defeat the General.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_id": "NMbOQ4HxEEyVTJTq",
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.NMbOQ4HxEEyVTJTq"
+    },
+    {
+      "sort": 250000,
+      "name": "Foundry VTT Tips",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Import the Compediums</h2><p>Import the module compediums to this world. You have Actors, Journals, Scenes and Playlist compendiums. Just right click the compedium and click <strong>Import All Content</strong>.</p><p></p><h2>Introduction Scene/Music</h2><p>We suggest explaining the history using the \"World scene\" and then beginning play in the \"Valley of Ashes.\"</p><p>For the first act, you can use the \"Dungeon scene\" and introduce the \"Shadows in the Chains\" scenario at some point.</p><p>World Scene: @UUID[Compendium.suicide-squad-daggerheart-adventure.scenes.Scene.B6IDziB9QHgd4Mj9]{World}</p><p>Dungeon Scene: @UUID[Compendium.suicide-squad-daggerheart-adventure.scenes.Scene.prwk5ZnFZ0RS4h9e]{Dungeon}</p><p>Music: @UUID[Compendium.suicide-squad-daggerheart-adventure.playlist.Playlist.2rOV4SehJnJZ3esj]{Suicide Squad}</p><p></p><h2>Automatic Token Rotation</h2><p>The tokens in this adventure don't work well with the Automatic Token Rotation feature. To disable it:</p><ol><li><p>Go to core settings</p></li><li><p>Uncheck Automatic Token Rotation</p></li></ol><p></p><h2>Share Media</h2><p>The module Share Media makes easy to share images in the journals. It's a recommend module.</p><p></p><h2>Image Hover</h2><p>This module lets players see the token art by hovering their mouse over it.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_id": "JtnLHqTrAkNQymwp",
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.JtnLHqTrAkNQymwp"
+    },
+    {
+      "sort": 400000,
+      "name": "Common NPCs",
+      "type": "text",
+      "_id": "fu5LiFKOkvCqJ9Mb",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Important</h2><p>The NPCs below are suggestions that you can modify as needed, for example, by changing their location or motivation.</p><p></p><h2>Sergeant Kaelen Vance</h2><p>A grizzled veteran of the Iron Wound War, now serving in the Kareth city guard in Silvercross. He despises General Draavos for his brutal tactics that cost him his friends and his leg. He is a potential source of insider information about military patrols and Draavos's operations, but his loyalty to Kareth is absolute.</p><p></p><h2>\"Whispers\"</h2><p>The quiet and observant owner of \"The Thirsty Boar\" inn in Brackengate. She is a retired Valdori spy who keeps her finger on the pulse of the borderlands. For the right price, or the right motivation, she can provide crucial intelligence on the convoy's movements or the identities of Draavos's agents.</p><p></p><h2>Master Valerius</h2><p>An elderly and paranoid scholar of arcane arts hiding in the underbelly of Silvercross. He specializes in forbidden runes and curses. While he cannot break the curse, he might know of a way to interfere with Draavos's medallion, but his help will come at a steep price, as he lives in constant fear of agents like the General.</p><p></p><h2>Lyra, the Silent Shadow</h2><p>One of General Draavos's top spies, often disguised as a simple merchant or traveler. Unlike her peers, Lyra is ruthlessly efficient and communicates with Draavos through a rare magical sending stone. She is observant and will be a constant, unseen threat, testing the party's loyalty from the shadows.</p><p></p><h2>Orin Stonehand</h2><p>A former Karethian combat engineer who lost his arm and his commission during the Meat Grinder phase of the war. He now runs a small, struggling blacksmith shop in Vanguard City. He holds a deep-seated grudge against the \"war hawk\" generals and could be persuaded to craft special equipment or create a diversion.</p><p></p><h2>Lady Arisylia Vane</h2><p>A minor Karethian noble in Vanguard City whose family fortune was decimated by the war. She is a political opponent of General Draavos and a secret pacifist. She could provide access to high-level political circles or Aegisgard Castle if the players can prove Draavos's treachery.</p><p></p><h2>Fenrir, the King's Hound</h2><p>A loyal and perceptive captain of the Royal Guard of Kareth, assigned to Prince Aelric's honor guard. He is an honorable man who is fiercely loyal to his king, not to any single general. If the players approach him with convincing evidence, he could become a powerful ally against Draavos.</p><p></p><h2>Brenna, the Prince's Handmaiden</h2><p>A young and nervous servant traveling with Prince Aelric's convoy. She is fiercely loyal to the prince but also easily frightened. She could be a weak link for the party to exploit for information on the Prince's habits and security, or her loyalty could prove to be an unexpected obstacle.</p><p></p><h2>Roric the Defiant</h2><p>A former soldier who deserted during the War of the Iron Wound and now leads a small band of outlaws in the wilderness between Brackengate and Silvercross. He has no love for either kingdom and could be a chaotic neutral force—willing to help the party ambush the convoy for a share of the loot, but just as likely to betray them.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.fu5LiFKOkvCqJ9Mb"
+    },
+    {
+      "sort": 350000,
+      "name": "Main NPCs",
+      "type": "text",
+      "_id": "QQUR1JqVPWBVSdGM",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Prince Aelric</h2><p>Prince Aelric is the face of a new generation that yearns for peace but was forged in the shadows of a brutal war. His idealism is not a childish naivety; it is a conscious choice, a conviction that the cycle of violence that consumed his father's youth must not be his legacy. He is a skilled swordsman, trained from childhood not for glory in battle, but for self-defense and the protection of his people, viewing the sword as a last resort, not the first. While he firmly believes in diplomacy, he is no fool; he understands that men like General Draavos see his quest for peace as weakness. He carries the weight of his kingdom's hope, and behind his calm and diplomatic demeanor lies a steely determination not to let the fragile truce shatter.</p><img src=\"modules/suicide-squad-daggerheart-adventure/imgs/PrinceAelric.webp\" height=\"400\" /><p></p><h2>Lady Elara</h2><p>Lady Elara is the strategic mind and arcane shield behind Prince Aelric. Her intelligence is not merely academic; it is sharpened by courtly intrigue and the need to anticipate threats before they materialize. As the prince's advisor, she is fiercely protective, acting almost as a mother figure who sees Aelric's potential and will do anything to ensure he has the chance to reign in peace. Her keen perception has already left her unsettled; she senses the tension in Kareth's hospitality and suspects the diplomatic mission is a facade for something more sinister. As a powerful mage, her distrust is not based solely on instinct but also on a sensitivity to magical currents, making her the most likely person to notice the curse afflicting the characters. She is the most powerful ally the group could hope for, as she has the ability to interfere with the runes' magic, but her trust must be earned with irrefutable proof.</p><img src=\"modules/suicide-squad-daggerheart-adventure/imgs/LadyElara.webp\" height=\"400\" /><p></p><h2>Commander Thorne</h2><p>Commander Thorne is a man shaped by the \"War of the Iron Wound.\" Every scar on his body tells the story of a brutal battle, and his eyes carry the weight of the soldiers he lost in the muddy fields of the Green Valley. His loyalty to Prince Aelric is absolute, but his pragmatism borders on pessimism. He trusts in steel, not words, and his distrust of anyone from Kareth is deep-seated and unyielding. He views honor and discipline as the only pillars that keep a man alive in enemy territory. Thorne is the primary obstacle to any physical attack, as his mind is always calculating angles of attack, escape routes, and potential threats. He is observant, methodical, and will not be fooled by disguises or distractions. To him, everyone in Kareth is a potential threat until proven otherwise, and the group of criminals disguised as soldiers will certainly attract his watchful and suspicious gaze.</p><img src=\"modules/suicide-squad-daggerheart-adventure/imgs/CommanderThorne.webp\" height=\"400\" /><p></p><h2>General Malrik Draavos</h2><p>General Malrik Draavos is the architect of the players' damnation and a man who views peace not as an achievement, but as a festering wound. He is the living embodiment of the \"War of the Iron Wound,\" a conflict that did not just shape him but perfected him into a master of tactical cruelty and political maneuvering. His ambition is a bottomless chasm, masked by a veneer of patriotic fervor for Kareth. He genuinely believes the kingdom's sacrifices during the fifteen-year war will only be validated by total victory and the annexation of the Green Valley's resources. To him, the \"Armistice of the Burned Fields\" is a national humiliation, a pause that allows the enemy to regather its strength.</p><p>Draavos's defining trait is his calculated ruthlessness. He is not a chaotic brute; every act of cruelty is a deliberate move on a grand chessboard. The public execution of the defiant prisoner in the dungeon wasn't an act of anger, but a cold, efficient demonstration of power designed to ensure the party's absolute obedience. He sees people—whether soldiers, prisoners, or princes—not as individuals, but as assets or obstacles to be managed or removed. This is why he selected known criminals for his mission; their tainted pasts make them the perfect scapegoats, and their lives are utterly disposable. He wears his command medallion not just as a tool, but as a symbol of his philosophy: that loyalty is best secured not through inspiration, but through the ever-present threat of a swift and violent end.</p><img src=\"modules/suicide-squad-daggerheart-adventure/imgs/GeneralMalrikDraavos.webp\" height=\"400\" />"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!6O6kyvVoYnEw5fIw.QQUR1JqVPWBVSdGM"
+    }
+  ],
+  "folder": null,
+  "categories": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "createdTime": 1759963810451,
+    "modifiedTime": 1759963810451,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "6O6kyvVoYnEw5fIw",
+  "sort": 0,
+  "_key": "!journal!6O6kyvVoYnEw5fIw"
+}
