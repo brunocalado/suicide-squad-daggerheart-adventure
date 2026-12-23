@@ -264,7 +264,7 @@
             "type": "effect",
             "_id": "iq5KzP5hgA4377fO",
             "systemPath": "actions",
-            "description": "<p><strong>Spend a Fear</strong> to describe how the Spy knows a secret about a PC in the scene.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -273,9 +273,8 @@
                 "key": "fear",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
                 "itemId": null,
-                "isTag": false
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -300,15 +299,11 @@
             "areas": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "action",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "_id": "csCWQuSqic5ckHeO",
       "img": "icons/magic/perception/orb-eye-scrying.webp",
@@ -343,7 +338,7 @@
             "type": "effect",
             "_id": "Ml8nt7SPNFc2iQno",
             "systemPath": "actions",
-            "description": "<p>When a PC or group is discussing something sensitive, you can <strong>mark a Stress</strong> to reveal that the Spy is present in the scene, observing them. If the Spy escapes the scene to report their findings, you gain <strong>1d4</strong> Fear.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -352,9 +347,8 @@
                 "key": "stress",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
                 "itemId": null,
-                "isTag": false
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -410,8 +404,8 @@
                   "base": false,
                   "resultBased": false,
                   "valueAlt": null,
-                  "itemId": null,
-                  "fullRestore": false
+                  "fullRestore": false,
+                  "itemId": null
                 }
               }
             },
@@ -446,15 +440,11 @@
             "areas": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "reaction",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "_id": "UvgVDn0YjISLdKE4",
       "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
@@ -482,7 +472,7 @@
       "name": "Orb of Communication",
       "type": "feature",
       "system": {
-        "description": "<p>Orb of Communication: This magical item is a sphere of bluish glass, small enough to fit in the palm of your hand, measuring about 3 inches (8 cm) in diameter. The orb can be used to send a brief message to the General. This process takes ten minutes, and the message must be spoken aloud, making it wise to find a secluded location before use. Activating the orb costs 1 Stress.</p>",
+        "description": "<p>This magical item is a sphere of bluish glass, small enough to fit in the palm of your hand, measuring about 3 inches (8 cm) in diameter. The orb can be used to send a brief message to the General. This process takes ten minutes, and the message must be spoken aloud, making it wise to find a secluded location before use. Activating the orb costs 1 Stress.</p>",
         "resource": null,
         "actions": {
           "JyZ9l8u8x0kYnrpG": {
@@ -530,7 +520,7 @@
         },
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
+        "featureForm": "action",
         "actorResources": [],
         "pools": [],
         "variables": []

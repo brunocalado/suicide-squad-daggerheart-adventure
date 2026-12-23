@@ -254,14 +254,14 @@
       "_id": "qEn4baWgkjKtmILp",
       "img": "icons/equipment/shield/shield-round-boss-wood-brown.webp",
       "system": {
-        "description": "<p>A creature who tries to move within Very Close range of the Guard must succeed on an Agility Roll. If additional Bladed Guards are standing in a line alongside the f i rst, and each is within Melee range of another guard in the line, the Diffi  culty increases by the total number of guards in that line.</p>",
+        "description": "<p>A creature who tries to move within Very Close range of the Guard must succeed on an Agility Roll. If additional Bladed Guards are standing in a line alongside the first, and each is within Melee range of another guard in the line, the Difficulty increases by the total number of guards in that line.</p>",
         "resource": null,
         "actions": {
           "3lbeEeJdjzPn0MoG": {
             "type": "attack",
             "_id": "3lbeEeJdjzPn0MoG",
             "systemPath": "actions",
-            "description": "<p>A creature who tries to move within Very Close range of the Guard must succeed on an Agility Roll. If additional Bladed Guards are standing in a line alongside the first, and each is within Melee range of another guard in the line, the Difficulty increases by the total number of guards in that line.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "passive",
             "cost": [],
@@ -311,15 +311,11 @@
             "areas": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "attribution": {},
         "gmNotes": "",
-        "granter": null,
         "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
@@ -354,10 +350,19 @@
             "type": "attack",
             "_id": "TK5R00afB1RIA6gp",
             "systemPath": "actions",
-            "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>mark a Stress</strong> to Restrain the target until they break free with a successful attack, Finesse Roll, or Strength Roll.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
-            "cost": [],
+            "cost": [
+              {
+                "consumeOnSuccess": true,
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "step": null
+              }
+            ],
             "uses": {
               "value": null,
               "max": "",
@@ -409,15 +414,11 @@
             "areas": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "action",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "effects": [
         {
@@ -432,7 +433,8 @@
             "changes": [],
             "conditionals": [],
             "duration": {
-              "description": ""
+              "type": "temporary",
+              "description": "<p>Until you break free with a successful attack, Finesse Roll, or Strength Roll.</p>"
             },
             "stacking": null,
             "targetDispositions": []

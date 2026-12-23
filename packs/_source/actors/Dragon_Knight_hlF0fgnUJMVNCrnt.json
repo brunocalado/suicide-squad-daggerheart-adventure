@@ -126,7 +126,7 @@
         "value": 3
       }
     },
-    "motivesAndTactics": "Exploit an opening, get some distance, knock off, balance\u001f strike from above",
+    "motivesAndTactics": "Exploit an opening, get some distance, knock off, balance strike from above",
     "attribution": {
       "srd": false
     },
@@ -135,7 +135,7 @@
     "disadvantageSources": [],
     "subTypes": {},
     "typeData": null,
-    "criticalThreshold": 20,
+    "criticalThreshold": 19,
     "tags": {}
   },
   "prototypeToken": {
@@ -232,10 +232,10 @@
   },
   "items": [
     {
-      "name": "High Ground - Passive",
+      "name": "High Ground",
       "type": "feature",
       "system": {
-        "description": "<p>High Ground - Passive: The Knight gains a +2 bonus to attack rolls</p><p>when attacking a target from above.</p>",
+        "description": "<p>The Knight gains a +2 bonus to attack rolls when attacking a target from above.</p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -252,7 +252,7 @@
       "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
       "effects": [
         {
-          "name": "High Ground - Passive",
+          "name": "High Ground",
           "type": "base",
           "system": {
             "rangeDependence": null,
@@ -333,10 +333,10 @@
       "_key": "!actors.items!hlF0fgnUJMVNCrnt.atw1SsRwX3YsIo39"
     },
     {
-      "name": "Enhanced Critical - Passive",
+      "name": "Enhanced Critical",
       "type": "feature",
       "system": {
-        "description": "<p>Enhanced Critical - Passive: The Knight’s attack roll counts as a critical success if the result on the d20 is a 19 or a 20.</p>",
+        "description": "<p>The Knight’s attack roll counts as a critical success if the result on the d20 is a 19 or a 20.</p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -372,28 +372,79 @@
       "_key": "!actors.items!hlF0fgnUJMVNCrnt.EJzKUCllNTAfECeR"
     },
     {
-      "name": "Leaping Strike - Action",
+      "name": "Leaping Strike",
       "type": "feature",
       "system": {
-        "description": "<p>Leaping Strike - Action: Mark a Stress and choose a target within Far range.</p><p></p><p>The Knight moves into Melee range of the target and make a standard attack against them. </p><p></p><p>On a success, gain a +1d12 bonus to the damage roll and the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage).</p>",
+        "description": "<p><strong>Mark a Stress</strong> and choose a target within Far range. The Knight moves into Melee range of the target and makes a standard attack against them. On a success, gain a <strong>+1d12</strong> bonus to the damage roll and the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage).</p>",
         "resource": null,
         "actions": {
           "JcWnJYRCG5faIYQ5": {
             "type": "attack",
+            "damage": {
+              "main": {
+                "base": false,
+                "applyTo": "hitPoints",
+                "resultBased": false,
+                "fullRestore": false,
+                "value": {
+                  "multiplier": "flat",
+                  "flatMultiplier": 1,
+                  "dice": "d12",
+                  "bonus": null,
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  }
+                },
+                "valueAlt": null,
+                "includeBase": true,
+                "direct": false,
+                "type": [
+                  "physical"
+                ],
+                "groupAttack": "",
+                "itemId": null
+              },
+              "resources": {
+                "armor": {
+                  "base": false,
+                  "applyTo": "armor",
+                  "resultBased": false,
+                  "fullRestore": false,
+                  "value": {
+                    "multiplier": "flat",
+                    "flatMultiplier": 0,
+                    "dice": "d6",
+                    "bonus": 1,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  },
+                  "valueAlt": null,
+                  "itemId": null
+                }
+              }
+            },
             "_id": "JcWnJYRCG5faIYQ5",
             "systemPath": "actions",
+            "baseAction": false,
             "description": "",
             "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
             "actionType": "action",
+            "triggers": [],
+            "areas": [],
             "cost": [
               {
                 "scalable": false,
                 "key": "stress",
                 "value": 1,
-                "step": null,
-                "consumeOnSuccess": false,
                 "itemId": null,
-                "isTag": false
+                "step": null,
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -402,35 +453,9 @@
               "recovery": null,
               "consumeOnSuccess": false
             },
-            "damage": {
-              "main": {
-                "value": {
-                  "custom": {
-                    "enabled": false,
-                    "formula": ""
-                  },
-                  "flatMultiplier": 2,
-                  "dice": "d12",
-                  "bonus": 3,
-                  "multiplier": "flat"
-                },
-                "applyTo": "hitPoints",
-                "type": [
-                  "physical"
-                ],
-                "base": false,
-                "resultBased": false,
-                "valueAlt": null,
-                "includeBase": false,
-                "direct": false,
-                "itemId": null,
-                "fullRestore": false
-              },
-              "resources": {}
-            },
             "target": {
               "type": "any",
-              "amount": null
+              "amount": 1
             },
             "effects": [],
             "roll": {
@@ -454,86 +479,7 @@
               "damageMod": "none"
             },
             "name": "Attack",
-            "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
-            "range": "far",
-            "baseAction": false,
-            "originItem": {
-              "type": "itemCollection"
-            },
-            "triggers": [],
-            "areas": []
-          },
-          "kyigB3fHA9r2WuLW": {
-            "type": "attack",
-            "_id": "kyigB3fHA9r2WuLW",
-            "systemPath": "actions",
-            "description": "",
-            "chatDisplay": true,
-            "actionType": "action",
-            "cost": [],
-            "uses": {
-              "value": null,
-              "max": "",
-              "recovery": null,
-              "consumeOnSuccess": false
-            },
-            "damage": {
-              "main": null,
-              "resources": {
-                "armor": {
-                  "value": {
-                    "custom": {
-                      "enabled": true,
-                      "formula": "1"
-                    },
-                    "multiplier": "flat",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null
-                  },
-                  "applyTo": "armor",
-                  "base": false,
-                  "resultBased": false,
-                  "valueAlt": null,
-                  "itemId": null,
-                  "fullRestore": false
-                }
-              }
-            },
-            "target": {
-              "type": "any",
-              "amount": null
-            },
-            "effects": [],
-            "roll": {
-              "type": null,
-              "trait": null,
-              "difficulty": null,
-              "bonus": null,
-              "advState": "neutral",
-              "diceRolling": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "compare": null,
-                "treshold": null
-              },
-              "useDefault": false
-            },
-            "save": {
-              "trait": null,
-              "difficulty": null,
-              "damageMod": "none"
-            },
-            "name": "Remove Armor",
-            "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
-            "range": "",
-            "baseAction": false,
-            "originItem": {
-              "type": "itemCollection"
-            },
-            "triggers": [],
-            "areas": []
+            "range": "far"
           }
         },
         "attribution": {
@@ -541,7 +487,7 @@
         },
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
+        "featureForm": "action",
         "actorResources": [],
         "pools": [],
         "variables": []

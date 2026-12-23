@@ -261,10 +261,19 @@
             "type": "attack",
             "_id": "84rwldOFvTPrrHJJ",
             "systemPath": "actions",
-            "description": "<p>Make an attack against a target within Far range. On a success, <strong>mark a Stress</strong> to deal <strong>1d12+3</strong> physical damage. If the target marks HP from this attack, they have disadvantage on Agility Rolls until they clear at least 1 HP.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
-            "cost": [],
+            "cost": [
+              {
+                "consumeOnSuccess": true,
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "step": null
+              }
+            ],
             "uses": {
               "value": null,
               "max": "",
@@ -292,8 +301,9 @@
                 "valueAlt": null,
                 "includeBase": false,
                 "direct": false,
-                "itemId": null,
-                "fullRestore": false
+                "fullRestore": false,
+                "groupAttack": "",
+                "itemId": null
               },
               "resources": {}
             },
@@ -338,15 +348,11 @@
             "areas": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "action",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "effects": [
         {

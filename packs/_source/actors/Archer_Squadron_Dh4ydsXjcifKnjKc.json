@@ -256,7 +256,7 @@
       "name": "Horde",
       "type": "feature",
       "system": {
-        "description": "When the @Lookup[@name] have marked half or more of their HP, their standard attack deals @Lookup[@system.typeData.hordeDamage] @Lookup[@system.attackDamageType] damage instead.",
+        "description": "<p>When the Squadron has marked half or more of their HP, their standard attack deals <strong>@Lookup[@system.typeData.hordeDamage]</strong> @Lookup[@system.attackDamageType] damage instead.</p>",
         "attribution": {},
         "gmNotes": "",
         "resource": null,
@@ -357,14 +357,14 @@
       "name": "Focused Volley",
       "type": "feature",
       "system": {
-        "description": "<p><strong>Spend a Fear</strong> to target a point within Far range. Make an attack with advantage against all targets within Close range of that point. Targets the Squadron succeeds against take <strong>1d10+4</strong> physical damage.</p><p>@Template[type:circle|range:c]</p>",
+        "description": "<p><strong>Spend a Fear</strong> to target a point within Far range. Make an attack with advantage against all targets within Close range of that point. Targets the Squadron succeeds against take <strong>1d10+4</strong> physical damage.</p>",
         "resource": null,
         "actions": {
           "uG7Hl2DqaT69aNs1": {
             "type": "attack",
             "_id": "uG7Hl2DqaT69aNs1",
             "systemPath": "actions",
-            "description": "<p><strong>Spend a Fear</strong> to target a point within Far range. Make an attack with advantage against all targets within Close range of that point. Targets the Squadron succeeds against take <strong>1d10+4</strong> physical damage.</p><p>@Template[type:circle|range:c]</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -373,9 +373,8 @@
                 "key": "fear",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
                 "itemId": null,
-                "isTag": false
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -403,8 +402,9 @@
                 "valueAlt": null,
                 "includeBase": false,
                 "direct": false,
-                "itemId": null,
-                "fullRestore": false
+                "groupAttack": "",
+                "fullRestore": false,
+                "itemId": null
               },
               "resources": {}
             },
@@ -436,23 +436,28 @@
             "name": "Attack",
             "img": "icons/skills/ranged/arrows-flying-triple-brown.webp",
             "range": "far",
+            "areas": [
+              {
+                "name": "Focused Volley",
+                "type": "placed",
+                "shape": "circle",
+                "size": "close",
+                "effects": [],
+                "hasHole": false
+              }
+            ],
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
             },
-            "triggers": [],
-            "areas": []
+            "triggers": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "action",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "_id": "Wuf5y9tJ88BwzLv2",
       "img": "icons/skills/ranged/arrows-flying-triple-brown.webp",
@@ -480,14 +485,14 @@
       "name": "Supressing Fire",
       "type": "feature",
       "system": {
-        "description": "<p><strong>Mark a Stress</strong> to target a point within Far range. Until the next roll with Fear, a creature who moves within Close range of that point must make an Agility Reaction Roll. On a failure, they take <strong>2d6+3</strong> physical damage. On a success, they take half damage.</p><p>@Template[type:circle|range:c]</p>",
+        "description": "<p><strong>Mark a Stress</strong> to target a point within Far range. Until the next roll with Fear, a creature who moves within Close range of that point must make an Agility Reaction Roll. On a failure, they take <strong>2d6+3</strong> physical damage. On a success, they take half damage.</p>",
         "resource": null,
         "actions": {
           "mH6mmJIMM1fwzePt": {
             "type": "attack",
             "_id": "mH6mmJIMM1fwzePt",
             "systemPath": "actions",
-            "description": "<p><strong>Mark a Stress</strong> to target a point within Far range. Until the next roll with Fear, a creature who moves within Close range of that point must make an Agility Reaction Roll. On a failure, they take <strong>2d6+3</strong> physical damage. On a success, they take half damage.</p><p>@Template[type:circle|range:c]</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -516,8 +521,9 @@
                 "valueAlt": null,
                 "includeBase": false,
                 "direct": false,
-                "itemId": null,
-                "fullRestore": false
+                "groupAttack": "",
+                "fullRestore": false,
+                "itemId": null
               },
               "resources": {}
             },
@@ -549,23 +555,28 @@
             "name": "Agility Roll",
             "img": "icons/skills/ranged/arrows-flying-salvo-blue.webp",
             "range": "",
+            "areas": [
+              {
+                "name": "Supressing Fire",
+                "type": "placed",
+                "shape": "circle",
+                "size": "close",
+                "effects": [],
+                "hasHole": false
+              }
+            ],
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
             },
-            "triggers": [],
-            "areas": []
+            "triggers": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "action",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "_id": "ayGHTtyjSuIR4BrV",
       "img": "icons/skills/ranged/arrows-flying-salvo-blue.webp",

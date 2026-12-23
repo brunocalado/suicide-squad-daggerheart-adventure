@@ -264,7 +264,7 @@
             "type": "effect",
             "_id": "39zC1I5DYozI47lP",
             "systemPath": "actions",
-            "description": "<p>Before or after making a standard attack, you can <strong>mark a Stress</strong> to teleport to a location within Far range.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -273,9 +273,8 @@
                 "key": "stress",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
                 "itemId": null,
-                "isTag": false
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -300,15 +299,11 @@
             "areas": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "attribution": {},
         "gmNotes": "",
-        "granter": null,
         "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "granter": null,
+        "actorResources": []
       },
       "_id": "PUUz48dsObawcSgp",
       "img": "icons/magic/movement/pinwheel-turning-blue.webp",
@@ -336,14 +331,14 @@
       "name": "Refresh Warding Sphere",
       "type": "feature",
       "system": {
-        "description": "<p><strong>Mark a Stress</strong> to refresh the Wizard’s “Warding Sphere” reaction.</p>",
+        "description": "<p><strong>Mark a Stress</strong> to refresh @Lookup[@name]'s \"Warding Sphere\" reaction.</p>",
         "resource": null,
         "actions": {
           "FCuksmAGRC4061zm": {
             "type": "effect",
             "_id": "FCuksmAGRC4061zm",
             "systemPath": "actions",
-            "description": "<p><strong>Mark a Stress</strong> to refresh the Wizard’s “Warding Sphere” reaction.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -352,9 +347,8 @@
                 "key": "stress",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
                 "itemId": null,
-                "isTag": false
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -379,15 +373,11 @@
             "areas": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "action",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "_id": "dI2MGjC7NFAru1Gd",
       "img": "icons/magic/defensive/shield-barrier-blades-teal.webp",
@@ -415,14 +405,14 @@
       "name": "Eruption",
       "type": "feature",
       "system": {
-        "description": "<p><strong>Spend a Fear</strong> and choose a point within Far range. A Very Close area around that point erupts into impassable terrain. All targets within that area must make an Agility Reaction Roll (14). Targets who fail take <strong>2d10</strong> physical damage and are thrown out of the area. Targets who succeed take half damage and aren’t moved.</p><p>@Template[type:circle|range:vc]</p>",
+        "description": "<p><strong>Spend a Fear</strong> and choose a point within Far range. A Very Close area around that point erupts into impassable terrain. All targets within that area must make an Agility Reaction Roll (14). Targets who fail take <strong>2d10</strong> physical damage and are thrown out of the area. Targets who succeed take half damage and aren't moved.</p>",
         "resource": null,
         "actions": {
           "vnMq4NuQO6GYxWhM": {
             "type": "attack",
             "_id": "vnMq4NuQO6GYxWhM",
             "systemPath": "actions",
-            "description": "<p><strong>Spend a Fear</strong> and choose a point within Far range. A Very Close area around that point erupts into impassable terrain. All targets within that area must make an Agility Reaction Roll (14). Targets who fail take <strong>2d10</strong> physical damage and are thrown out of the area. Targets who succeed take half damage and aren’t moved.</p><p>@Template[type:circle|range:vc]</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -431,9 +421,8 @@
                 "key": "fear",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
                 "itemId": null,
-                "isTag": false
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -463,8 +452,8 @@
                 "valueAlt": null,
                 "includeBase": false,
                 "direct": false,
-                "itemId": null,
-                "fullRestore": false
+                "fullRestore": false,
+                "itemId": null
               },
               "resources": {}
             },
@@ -496,23 +485,28 @@
             "name": "Roll Save",
             "img": "icons/magic/earth/barrier-stone-explosion-red.webp",
             "range": "far",
+            "areas": [
+              {
+                "name": "Eruption",
+                "type": "placed",
+                "shape": "circle",
+                "size": "veryClose",
+                "effects": [],
+                "hasHole": false
+              }
+            ],
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
             },
-            "triggers": [],
-            "areas": []
+            "triggers": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "action",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "_id": "PnQ0m0FLnpht7oE4",
       "img": "icons/magic/earth/barrier-stone-explosion-red.webp",
@@ -547,7 +541,7 @@
             "type": "attack",
             "_id": "DFHR8LtvjZjHP6BL",
             "systemPath": "actions",
-            "description": "<p><strong>Spend a Fear</strong> to unleash a precise hail of magical blasts. All targets in the scene must make an Agility Reaction Roll. Targets who fail take <strong>2d12</strong> magic damage. Targets who succeed take half damage.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -556,9 +550,8 @@
                 "key": "fear",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
                 "itemId": null,
-                "isTag": false
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -588,8 +581,8 @@
                 "valueAlt": null,
                 "includeBase": false,
                 "direct": false,
-                "itemId": null,
-                "fullRestore": false
+                "fullRestore": false,
+                "itemId": null
               },
               "resources": {}
             },
@@ -629,15 +622,11 @@
             "areas": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "action",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "_id": "s2luvEVxJLZmOrdh",
       "img": "icons/magic/light/projectiles-trio-pink.webp",
@@ -665,19 +654,19 @@
       "name": "Warding Sphere",
       "type": "feature",
       "system": {
-        "description": "<p>When the Wizard takes damage from an attack within Close range, deal <strong>2d6</strong> magic damage to the attacker. This reaction can’t be used again until the Wizard refreshes it with their “Refresh Warding Sphere” action.</p>",
+        "description": "<p>When @Lookup[@name] takes damage from an attack within Close range, deal <strong>2d6</strong> magic damage to the attacker. This reaction can't be used again until @Lookup[@name] refreshes it with their \"Refresh Warding Sphere\" action.</p>",
         "resource": null,
         "actions": {
           "2fHrpaZW9toi6nin": {
             "type": "damage",
             "_id": "2fHrpaZW9toi6nin",
             "systemPath": "actions",
-            "description": "<p>When the Wizard takes damage from an attack within Close range, deal <strong>2d6</strong> magic damage to the attacker. This reaction can’t be used again until the Wizard refreshes it with their “Refresh Warding Sphere” action.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
             "uses": {
-              "value": null,
+              "value": 0,
               "max": "1",
               "recovery": null,
               "consumeOnSuccess": false
@@ -703,8 +692,8 @@
                 "valueAlt": null,
                 "includeBase": false,
                 "direct": false,
-                "itemId": null,
-                "fullRestore": false
+                "fullRestore": false,
+                "itemId": null
               },
               "resources": {}
             },
@@ -724,15 +713,11 @@
             "areas": []
           }
         },
-        "attribution": {
-          "srd": false
-        },
+        "featureForm": "reaction",
+        "attribution": {},
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
-        "actorResources": [],
-        "pools": [],
-        "variables": []
+        "actorResources": []
       },
       "_id": "9cPigHRcUfJC9gD8",
       "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
@@ -757,18 +742,57 @@
       "_key": "!actors.items!o9Yqb4670Zu5gwCY.9cPigHRcUfJC9gD8"
     },
     {
-      "name": "Dispel Curse - Action",
+      "name": "Dispel Curse",
       "type": "feature",
       "system": {
-        "description": "<p>Dispel Curse - Action: Mark a Stress. The curse on the target is suppressed. The target ignores all mechanical effects of the curse for some time.</p>",
+        "description": "<p>Mark a Stress. The curse on the target is suppressed. The target ignores all mechanical effects of the curse for some time.</p>",
         "resource": null,
-        "actions": {},
+        "actions": {
+          "Vb6mQe1KzRj5NxPo": {
+            "type": "effect",
+            "_id": "Vb6mQe1KzRj5NxPo",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "step": null,
+                "itemId": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "self",
+              "amount": null
+            },
+            "name": "Mark Stress",
+            "img": "icons/magic/movement/pinwheel-turning-blue.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
         "attribution": {
           "srd": false
         },
         "gmNotes": "",
         "granter": null,
-        "featureForm": "passive",
+        "featureForm": "action",
         "actorResources": [],
         "pools": [],
         "variables": []
