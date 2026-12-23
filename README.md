@@ -64,23 +64,18 @@ During character creation, you must decide on the significant crime (or crimes) 
 
 All characters for this adventure begin at Level 4. This reflects your experience and the notoriety that ultimately led to your capture.
 
-# Instalation
+# Installation
+It needs Foundry VTT 14 and the Daggerheart system 2.14.1 or newer.
 
-## Search Foundry VTT Modules
-1. Search for **Suicide Squad (Daggerheart Adventure)**
+1. In the Foundry VTT setup screen, open **Add-on Modules** and click **Install Module**.
+2. Paste this link in **Manifest URL** and click **Install**:
 
-## Instalação Manual
-1. Go to **Modules** and use the link: 
-https://raw.githubusercontent.com/brunocalado/suicide-squad-daggerheart-adventure/main/module.json
+```
+https://github.com/brunocalado/suicide-squad-daggerheart-adventure/releases/latest/download/module.json
+```
 
-# How To 
-Import the compendiums inside de module to the world.
-
-# More Adventures!
-## I Wish (Daggerheart Adventure)
-A wealthy merchant has been cursed and is doomed to die within a few weeks. The only hope of breaking the curse lies in a legendary artifact said to rest deep within a mountain. With time running out, the merchant is organizing one final expedition to retrieve the item—or die trying. He has summoned a group of remarkable individuals to undertake this perilous mission.
-
-Search for **I Wish (Daggerheart Adventure)** in Foundry VTT modules.
+# How To
+Import the compendiums inside the module into the world.
 
 # Changelog
 You can read changes at [CHANGELOG](CHANGELOG.md)
@@ -97,3 +92,34 @@ The music is made with AI. They are under https://help.suno.com/en/articles/2410
 
 # Mestre Digital
 About this module creator: https://sites.google.com/view/mestredigitalmodules
+
+# 🧰 My Daggerheart Modules
+
+| Module | Description |
+| :--- | :--- |
+| 💀 [**Adversary Manager**](https://github.com/brunocalado/daggerheart-advmanager) | Scale adversaries instantly and build balanced encounters. |
+| 🖼️ [**Art Mapper**](https://github.com/brunocalado/dh-assets) | Automatically assigns artwork to system compendiums, actors, tokens, and custom module content — keeping your visuals organized and up to date. |
+| 💥 [**Critical**](https://github.com/brunocalado/daggerheart-critical) | Animated criticals. |
+| 💠 [**Custom Stat Tracker**](https://github.com/brunocalado/dh-new-stat-tracker) | Add custom trackers to actors. |
+| ☠️ [**Death Moves**](https://github.com/brunocalado/daggerheart-death-moves) | Enhances the Death Move moment with a dramatic interface and full automation. |
+| 📏 [**Distances**](https://github.com/brunocalado/daggerheart-distances) | Visualizes combat ranges with customizable rings and hover calculations. |
+| 📦 [**Extra Content**](https://github.com/brunocalado/daggerheart-extra-content) | Homebrew content pack. |
+| 😱 [**Fear Tracker**](https://github.com/brunocalado/daggerheart-fear-tracker) | Adds an animated slider bar with configurable fear tokens to the UI. |
+| 🧟 [**Horde**](https://github.com/brunocalado/dh-horde) | Explode single horde tokens into dozens of individual tokens and manage their movement and stats automatically. |
+| 🎁 [**Mystery Box**](https://github.com/brunocalado/dh-mystery-box) | Introduces mystery box mechanics for random loot and surprises. |
+| 📝 [**Nice Sheets**](https://github.com/brunocalado/dh-nice-sheets) | An alternative character sheet with a resource sidebar, ranked trait plaques, and the character's art filling the background. |
+| ⚡ [**Quick Actions**](https://github.com/brunocalado/daggerheart-quickactions) | Quick access to common mechanics like Falling Damage, Downtime, etc. |
+| 📜 [**Quick Rules**](https://github.com/brunocalado/daggerheart-quickrules) | Fast and accessible reference guide for the core rules. |
+| 🤖 [**Resource Macros**](https://github.com/brunocalado/daggerheart-fear-macros) | Automatically executes macros when the Fear, Hope, Stress, HP, or Armor resources change. |
+| 🎲 [**Stats**](https://github.com/brunocalado/daggerheart-stats) | Tracks dice rolls from GM and Players. |
+| 🧠 [**Stats Toolbox**](https://github.com/brunocalado/dh-statblock-importer) | Import actors using a statblock. |
+| 🛒 [**Store**](https://github.com/brunocalado/daggerheart-store) | A dynamic, interactive, and fully configurable in-game store. |
+| 🔍 [**Unidentified**](https://github.com/brunocalado/dh-unidentified) | Obfuscates item names and descriptions until they are identified by the players. |
+| 🌌 [**Void**](https://github.com/brunocalado/the-void-unofficial) | Unofficial module that brings The Void playtesting content — experimental classes, subclasses, ancestries, communities, adversaries, loot, weapons, and more. |
+
+# 🗺️ Adventures
+
+| Adventure | Description |
+| :--- | :--- |
+| ✨ [**I Wish**](https://github.com/brunocalado/i-wish-daggerheart-adventure) | A wealthy merchant is cursed; one final expedition may be the only hope. |
+| 💣 [**Suicide Squad**](https://github.com/brunocalado/suicide-squad-daggerheart-adventure) | Criminals forced to serve a ruthless master in a land on the brink of war. |
