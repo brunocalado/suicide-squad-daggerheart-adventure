@@ -50,20 +50,19 @@
   "folder": null,
   "sorting": "a",
   "ownership": {
-    "default": 0,
-    "YUtlcC1DVzkirPaJ": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.350",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
-    "createdTime": 1759963725591,
-    "modifiedTime": 1759963725591,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "systemVersion": "2.14.1",
+    "createdTime": 1798033772791,
+    "modifiedTime": 1798033772792,
+    "lastModifiedBy": "e8hRiBqMYpLGXQ0P"
   },
   "_id": "2rOV4SehJnJZ3esj",
   "sort": 0,

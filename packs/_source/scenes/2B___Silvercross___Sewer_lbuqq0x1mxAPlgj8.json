@@ -3,21 +3,6 @@
   "name": "2B - Silvercross - Sewer",
   "navigation": false,
   "navOrder": 0,
-  "background": {
-    "src": "modules/suicide-squad-daggerheart-adventure/maps/Silvercross-sewer.jpg",
-    "anchorX": 0,
-    "anchorY": 0,
-    "offsetX": 0,
-    "offsetY": 0,
-    "fit": "fill",
-    "scaleX": 1,
-    "scaleY": 1,
-    "rotation": 0,
-    "tint": "#ffffff",
-    "alphaThreshold": 0
-  },
-  "foreground": null,
-  "foregroundElevation": null,
   "thumb": "modules/suicide-squad-daggerheart-adventure/assets/scenes/lbuqq0x1mxAPlgj8-thumb.webp",
   "width": 3600,
   "height": 3600,
@@ -25,9 +10,8 @@
   "initial": {
     "x": 1962,
     "y": 1806,
-    "scale": 0.30564351989705935
+    "scale": 0.306
   },
-  "backgroundColor": "#000000",
   "grid": {
     "type": 1,
     "size": 72,
@@ -40,12 +24,11 @@
   },
   "tokenVision": true,
   "fog": {
-    "exploration": false,
-    "overlay": null,
     "colors": {
       "explored": null,
       "unexplored": null
-    }
+    },
+    "mode": 0
   },
   "environment": {
     "darknessLevel": 0,
@@ -119,6 +102,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.C7HdsyuHCHlUMxIn"
     },
     {
@@ -156,6 +141,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.tXloMMXKQBQMaWRz"
     },
     {
@@ -193,6 +180,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.p3kR6mXYLnKV93TC"
     },
     {
@@ -230,6 +219,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.rDFs70n2MfFzqLEV"
     },
     {
@@ -267,6 +258,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.ZRPKClgo7ZqtQgK5"
     },
     {
@@ -304,6 +297,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.4jUfWLnbMm2JDNE9"
     },
     {
@@ -341,6 +336,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.VuSJeNVRGK3zLVs3"
     },
     {
@@ -378,6 +375,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.RE4hPixqgTcANi1O"
     },
     {
@@ -415,6 +414,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.HOBwriVueXBY9ypO"
     },
     {
@@ -452,6 +453,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.iP2pdJxQVLMKclba"
     },
     {
@@ -489,6 +492,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.aFRcCDxXF8Hzkhow"
     },
     {
@@ -526,6 +531,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.vVwkHZPq6ApGzVxS"
     },
     {
@@ -563,6 +570,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.GTOyD1NK4VkAhu4w"
     },
     {
@@ -600,6 +609,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.OMnyUmjB8kV2gblb"
     },
     {
@@ -637,6 +648,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.gSQEQ5bj4Ue5X2gg"
     },
     {
@@ -674,6 +687,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.Yk8mRt9vopVlniDD"
     },
     {
@@ -711,6 +726,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.1GqtarY44ocGcgo4"
     },
     {
@@ -748,6 +765,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.lQtgmXbrMLyQvMfA"
     },
     {
@@ -785,6 +804,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.WsaSFZEPdtF5zyFr"
     },
     {
@@ -822,6 +843,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.qmi0o1Hu565UJGh1"
     },
     {
@@ -859,6 +882,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.MPF9SNO4zl0I8cte"
     },
     {
@@ -896,6 +921,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.eUGKjLchAJMtagOr"
     },
     {
@@ -933,6 +960,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.lRE8eDtowlDc5SPV"
     },
     {
@@ -970,6 +999,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.5X9jkqBd1VwoplWJ"
     },
     {
@@ -1007,6 +1038,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.mxj2hyL9JLFh5E9p"
     },
     {
@@ -1044,6 +1077,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.qAJPjNELMiK02JHN"
     },
     {
@@ -1081,6 +1116,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.IpskEELjkUD46VMx"
     },
     {
@@ -1118,6 +1155,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.i3EGQOHTgWWL8iiR"
     },
     {
@@ -1155,6 +1194,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.cKN6ijtRMR5YIIUg"
     },
     {
@@ -1192,6 +1233,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.WhAXeHrbQjTDy9IG"
     },
     {
@@ -1229,6 +1272,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.mkWpL6PpMXLrSP36"
     },
     {
@@ -1266,6 +1311,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.QyOF5Mul7wgSWwqd"
     },
     {
@@ -1303,6 +1350,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.jzbGa0kyz0joc0Ms"
     },
     {
@@ -1340,6 +1389,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.hrFCY3rxCMdbJ693"
     },
     {
@@ -1377,6 +1428,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.C5rPenga2yMtmUb3"
     },
     {
@@ -1414,6 +1467,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.mil19SeMAqIkSPFd"
     },
     {
@@ -1451,6 +1506,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.pWRWitk2PrhGTdJI"
     },
     {
@@ -1488,6 +1545,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.lL8d2QvKP7O1I79K"
     },
     {
@@ -1525,6 +1584,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.qJ2w2lyaFliDwGlb"
     },
     {
@@ -1562,6 +1623,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.QlvMkNd32kGfvm8m"
     },
     {
@@ -1599,6 +1662,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.ZtkPH7YAendxE0SQ"
     },
     {
@@ -1636,6 +1701,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.XAkPP1KX61LffLjD"
     },
     {
@@ -1673,6 +1740,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.nSolxHsg4dBz6hH1"
     },
     {
@@ -1710,6 +1779,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.zAOcqxgUlnF4vktF"
     },
     {
@@ -1747,6 +1818,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.ApyzATKZtfViaJtu"
     },
     {
@@ -1784,6 +1857,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.FGxS8NdPNGm3N06v"
     },
     {
@@ -1821,6 +1896,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.P94fGutyWfCr4sCp"
     },
     {
@@ -1858,6 +1935,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.0jXUhVlOGq8oY3GH"
     },
     {
@@ -1895,6 +1974,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.3VfEdbLoQYJmjykz"
     },
     {
@@ -1932,6 +2013,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.A6r4ZhgS3Z4SFgDr"
     },
     {
@@ -1969,6 +2052,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.g8SDR31Y2WUrEt3i"
     },
     {
@@ -2006,6 +2091,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.5zOyyYADTYuqHMPg"
     },
     {
@@ -2043,6 +2130,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.Oz5wIhSt0KgVqpS5"
     },
     {
@@ -2080,6 +2169,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.2tetF4UGDZhHT0cp"
     },
     {
@@ -2117,6 +2208,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.Sfz3DIt6Kij99tUU"
     },
     {
@@ -2154,6 +2247,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.OyHy5IyBN6eH9vFE"
     },
     {
@@ -2191,6 +2286,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.w5BO98VudjZxIsnD"
     },
     {
@@ -2228,6 +2325,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.ExAW6gZzp7PIPvKr"
     },
     {
@@ -2265,6 +2364,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.Jb7uUkNQKGk1QiWP"
     },
     {
@@ -2302,6 +2403,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.tSZJvmsAykzvQEgA"
     },
     {
@@ -2339,6 +2442,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.q4By9Ck8WdP972Ka"
     },
     {
@@ -2376,6 +2481,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.HwgGJ7tpSFUlmhjS"
     },
     {
@@ -2413,6 +2520,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.29wPiHimYSz9cSaA"
     },
     {
@@ -2450,6 +2559,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.NdufO9K1T7FoAqWw"
     },
     {
@@ -2487,6 +2598,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.Zi0m1GbCCjpG03GH"
     },
     {
@@ -2524,6 +2637,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.2ocxjaHmiRO1W0eB"
     },
     {
@@ -2561,6 +2676,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.KFucelOVWVi8kMNb"
     },
     {
@@ -2598,6 +2715,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.fgi7JWAxbfXFvCd9"
     },
     {
@@ -2635,6 +2754,8 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.4lfkWOiX7F6n5srI"
     },
     {
@@ -2672,13 +2793,14 @@
       "vision": false,
       "hidden": false,
       "flags": {},
+      "levels": [],
+      "locked": false,
       "_key": "!scenes.lights!lbuqq0x1mxAPlgj8.zHjYPwgJdMzuDv4e"
     }
   ],
   "notes": [],
   "sounds": [],
   "regions": [],
-  "templates": [],
   "tiles": [],
   "walls": [
     {
@@ -2704,6 +2826,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.VRtpdL9Nazzfbyy0"
     },
     {
@@ -2729,6 +2852,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.4s10E891pUQDGd0P"
     },
     {
@@ -2754,6 +2878,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.9qxS6rbrUEJHkK4v"
     },
     {
@@ -2779,6 +2904,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.4DgFEcWnhm03o3su"
     },
     {
@@ -2804,6 +2930,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.PwcZC3G7GvYpUMuK"
     },
     {
@@ -2829,6 +2956,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.QOAFQT3D8cwIunAK"
     },
     {
@@ -2854,6 +2982,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.pgHYGW5SM76lgF0F"
     },
     {
@@ -2879,6 +3008,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.aqCSx6MHsT3aMq6e"
     },
     {
@@ -2904,6 +3034,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.L5tQSeMgsMMsrMls"
     },
     {
@@ -2929,6 +3060,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.MezbruEb3HdcZjIA"
     },
     {
@@ -2954,6 +3086,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.gsvagt5AH5vKumJU"
     },
     {
@@ -2979,6 +3112,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.e4SyxBZUwk0cAgNt"
     },
     {
@@ -3004,6 +3138,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.DZGRU5j6FB2gfpQb"
     },
     {
@@ -3029,6 +3164,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.xUmuWjoJKmbZj2su"
     },
     {
@@ -3054,6 +3190,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.SwQgngAL4WFPp4AR"
     },
     {
@@ -3079,6 +3216,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.6aWW42xFFkUFVi3k"
     },
     {
@@ -3104,6 +3242,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.QCjifXxiYdIDFiZg"
     },
     {
@@ -3129,6 +3268,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.lfC1TLR5nYY6HMjT"
     },
     {
@@ -3154,6 +3294,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.uhhbzAxLTBKJeCgf"
     },
     {
@@ -3179,6 +3320,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.IR0raNbT5FbxnbOI"
     },
     {
@@ -3204,6 +3346,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.jYD0GqELQwP7GlS0"
     },
     {
@@ -3229,6 +3372,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.RMdHWGqrusgOhJxf"
     },
     {
@@ -3254,6 +3398,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.K3OQEL7Lg2bD5LL5"
     },
     {
@@ -3279,6 +3424,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.xRk1jRpny9PIwrbp"
     },
     {
@@ -3304,6 +3450,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.fId9Na2C7mdLNXT1"
     },
     {
@@ -3329,6 +3476,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.ufywaaplZIDxx1Z9"
     },
     {
@@ -3354,6 +3502,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.TnXy1Zb2yzDvgs4p"
     },
     {
@@ -3379,6 +3528,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.H3JeRMdm3kPtyBhg"
     },
     {
@@ -3404,6 +3554,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.MHcYUuyLzvahwVwh"
     },
     {
@@ -3429,6 +3580,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.M1egb2rnYrIuhCvb"
     },
     {
@@ -3454,6 +3606,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.eFK7vv8CDjUCAj7a"
     },
     {
@@ -3479,6 +3632,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.MJIjG93QpPBc0x5x"
     },
     {
@@ -3504,6 +3658,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.CaT9wjc1WNDGwOVs"
     },
     {
@@ -3529,6 +3684,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.wojExjpGYSg4t7kh"
     },
     {
@@ -3554,6 +3710,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.XCtd2Hkks2vCfJBD"
     },
     {
@@ -3579,6 +3736,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.sRkimMXhNEuObuMT"
     },
     {
@@ -3604,6 +3762,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.2YM3mEbdqZee9BVi"
     },
     {
@@ -3629,6 +3788,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.F1mwQp1fGHXRrsWT"
     },
     {
@@ -3654,6 +3814,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.4vet9GrkAV7VaAgv"
     },
     {
@@ -3679,6 +3840,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.O4cUUalW9Bc7D5Ng"
     },
     {
@@ -3704,6 +3866,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.f6v2KUuuT9gRXmUM"
     },
     {
@@ -3729,6 +3892,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.7LrpMjhnitxLpklD"
     },
     {
@@ -3754,6 +3918,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.KglCQ4ujSw4ADREq"
     },
     {
@@ -3779,6 +3944,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.JUjLny0W3tujM0Oi"
     },
     {
@@ -3804,6 +3970,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.8hmsLmyVNCNecScs"
     },
     {
@@ -3829,6 +3996,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.19cJTWf1AFx2N6jU"
     },
     {
@@ -3854,6 +4022,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.u2w67Y47dwFV56Gr"
     },
     {
@@ -3879,6 +4048,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.hNQTfh3xn3oPFaFi"
     },
     {
@@ -3904,6 +4074,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.saD9N09uMbtxN4d9"
     },
     {
@@ -3929,6 +4100,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.kTrH3zjHznan91AY"
     },
     {
@@ -3954,6 +4126,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.S3w5ja7uZ0rUxE81"
     },
     {
@@ -3979,6 +4152,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.G6WcfJ1Y3BMTXehq"
     },
     {
@@ -4004,6 +4178,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.A00iFRPBTixamQBs"
     },
     {
@@ -4029,6 +4204,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.jO3EIMMo7FjlSbtV"
     },
     {
@@ -4054,6 +4230,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.iTSPJpwE46JeQuTX"
     },
     {
@@ -4079,6 +4256,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.RK6CuCF25ossrDSN"
     },
     {
@@ -4104,6 +4282,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.5SrUmlE3JJXgmXIW"
     },
     {
@@ -4129,6 +4308,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.mIjKexbJMTofYKd5"
     },
     {
@@ -4154,6 +4334,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.sCVQlIuv01fplZio"
     },
     {
@@ -4179,6 +4360,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.q90eoyhRK13yjoyT"
     },
     {
@@ -4204,6 +4386,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.qFui7Xc6T7sDT0Xk"
     },
     {
@@ -4229,6 +4412,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.OKz2CygXFQ6gXZBM"
     },
     {
@@ -4254,6 +4438,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.BQeoaO9xTEv78zii"
     },
     {
@@ -4279,6 +4464,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.yvxVt228txIR7T05"
     },
     {
@@ -4304,6 +4490,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.IfSsmyAtvvZnaO2d"
     },
     {
@@ -4329,6 +4516,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.r64QOLbTWxVhMFV6"
     },
     {
@@ -4354,6 +4542,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.LNT9pBLYtlb8S9Qc"
     },
     {
@@ -4379,6 +4568,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.Fc3TbeEnaRx8YuH2"
     },
     {
@@ -4404,6 +4594,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.QaWa9NXCVOIgKsfZ"
     },
     {
@@ -4429,6 +4620,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.fbsD977R4TfnESSF"
     },
     {
@@ -4454,6 +4646,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.XO8AEQSBO8FHq6wj"
     },
     {
@@ -4479,6 +4672,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.Reby8BNgda3p7HhV"
     },
     {
@@ -4504,6 +4698,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.PvzihZuuvlvodGLY"
     },
     {
@@ -4529,6 +4724,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.pYKes7rFUATeGQDZ"
     },
     {
@@ -4554,6 +4750,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.jsfWmOME6j2z0NUy"
     },
     {
@@ -4579,6 +4776,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.NQJpab9D5ajkYVrX"
     },
     {
@@ -4604,6 +4802,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.8HnZL0LkrMenWnDS"
     },
     {
@@ -4629,6 +4828,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.GNDiiKF7rA98pPgP"
     },
     {
@@ -4654,6 +4854,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.t4TLu8cilqCK9EyP"
     },
     {
@@ -4679,6 +4880,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.a93XurM10DovVfzm"
     },
     {
@@ -4704,6 +4906,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.hN9Nx8q0vZKo4YAj"
     },
     {
@@ -4729,6 +4932,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.50E16D2leIY40q4B"
     },
     {
@@ -4754,6 +4958,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.IjzAEMEpHzzujWDl"
     },
     {
@@ -4779,6 +4984,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.lEfKCHCYn6Uem9uT"
     },
     {
@@ -4804,6 +5010,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.z3B05x7806XvWrri"
     },
     {
@@ -4829,6 +5036,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.jepJvZIV5Io7km4K"
     },
     {
@@ -4854,6 +5062,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.UXh94gsnFT7EsCTb"
     },
     {
@@ -4879,6 +5088,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.pdMHbx355qJjPZUT"
     },
     {
@@ -4904,6 +5114,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.1kEyVFf9zi4JBxMJ"
     },
     {
@@ -4929,6 +5140,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.5WhnaWRkYISpFCDA"
     },
     {
@@ -4954,6 +5166,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.BjR6xIZhLijnjh6L"
     },
     {
@@ -4979,6 +5192,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.WQn4tYOq6OwnKQVx"
     },
     {
@@ -5004,6 +5218,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.XXuweLfw8nmIoAUK"
     },
     {
@@ -5029,6 +5244,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.PdpwaJPQPlh595bj"
     },
     {
@@ -5054,6 +5270,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!lbuqq0x1mxAPlgj8.ePI8i1YEcnjuB63a"
     }
   ],
@@ -5067,12 +5284,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
-    "createdTime": 1759256529609,
-    "modifiedTime": 1759407012814,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "systemVersion": "2.14.1",
+    "createdTime": 1798033770884,
+    "modifiedTime": 1798033771401,
+    "lastModifiedBy": "e8hRiBqMYpLGXQ0P"
   },
   "navName": "Silvercross - Sewer",
   "_id": "lbuqq0x1mxAPlgj8",
@@ -5081,6 +5298,65 @@
   },
   "active": false,
   "sort": 0,
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "2B - Silvercross - Sewer",
+      "background": {
+        "color": "#000000",
+        "src": "modules/suicide-squad-daggerheart-adventure/maps/Silvercross-sewer.jpg",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798033770884,
+        "modifiedTime": 1798033770884,
+        "lastModifiedBy": "e8hRiBqMYpLGXQ0P",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": null
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!lbuqq0x1mxAPlgj8.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
   "_key": "!scenes!lbuqq0x1mxAPlgj8",
-  "levels": []
+  "templates": []
 }
