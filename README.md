@@ -7,6 +7,9 @@ This module includes maps and npcs with art.
 </p>
 
 # About
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Donate-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/mestredigital) [![More Modules](https://img.shields.io/badge/Foundry%20VTT-More%20Modules-red?style=for-the-badge&logo=gamepad)](https://mestredigital.online/pages/projetos-en)
+
 ## Adventure Summary
 For you, freedom is over. The past, with all its crimes and dark glories, has finally caught up to you.
 
