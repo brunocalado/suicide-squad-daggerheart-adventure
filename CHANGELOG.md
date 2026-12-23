@@ -1,4 +1,4 @@
-# Unreleased
+# 1.1.0
 - [Breaking][Changed] Requires Foundry VTT 14 and Daggerheart 2.14.1 or newer.
 - [Changed] The module is now installed and updated from its GitHub releases.
 - [Added] Adversary features spend Stress, gain Fear, place areas and start countdowns from their own buttons.
